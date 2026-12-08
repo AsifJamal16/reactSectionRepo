@@ -1,0 +1,46 @@
+body{
+  background-color: black;
+  color: white;
+}
+.mainDiv{
+  height: 300px;
+  width: 500px;
+  margin: 60px auto;
+  border: 1px solid gray;
+  border-radius: 12px;
+  background-color: rgb(33, 33, 33);
+  color: white;
+}
+h1{
+  text-align: center;
+  color:white;
+}
+.textSection{
+  height: 100px;
+  width: 400px;
+  margin-top: 3px;
+  margin-left: 50px;
+  border-radius: 12px;
+}
+textarea{
+  height: 100%;
+  width: 100%;
+  resize: none;
+  border: none;
+  border-radius: 7px;
+  padding-left: 5px;
+}
+
+.paraSection{
+  height: auto;
+  width: 400px;
+  margin-left: 50px;
+  margin-top: 20px;
+}
+.paraSection p{
+  color: white;
+}
+.alertMessage{
+  color: red;
+  margin-left: 40px;
+}
