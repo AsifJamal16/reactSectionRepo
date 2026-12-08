@@ -1,0 +1,37 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.mainDiv{
+  height: 200px;
+  width: 400px;
+  margin: 100px auto;
+  border: 1px solid gray;
+  border-radius: 12px;
+}
+.headingDiv{
+  height: 40px;
+  width: 100px;
+  margin-top: 60px;
+  margin-left: 180px;
+}
+h2{
+  font-size: 50px;
+}
+.buttonDiv{
+  height: 30px;
+  width: 230px;
+  margin-left: 92px;
+  margin-top: 20px;
+}
+button{
+  margin-left: 20px;
+  height: 20px;
+  width: 80px;
+  cursor: pointer;
+}
+h5{
+  color: red;
+  text-align: center;
+}
